@@ -1,0 +1,26 @@
+{
+  "name": "freecrow-web-design",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "next build && node -e \"require('fs').rmSync('out/ffmpeg/ffmpeg-core.wasm',{force:true})\"",
+    "dev": "next dev -p 3100",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ffmpeg/core": "^0.12.10",
+    "@ffmpeg/ffmpeg": "^0.12.15",
+    "@ffmpeg/util": "^0.12.2",
+    "@huggingface/transformers": "^3.7.6",
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
