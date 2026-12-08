@@ -6,12 +6,12 @@ Free online tools that run 100% in your browser: no sign-up, no uploads, no limi
 
 ## Tools
 
-- [Transcriber](https://freecrow.com/en/transcriber/): video or audio to text with Whisper, in the browser
-- [Subtitles](https://freecrow.com/en/subtitles/): generate SRT and VTT subtitles
-- [Video to MP3](https://freecrow.com/en/video-to-mp3/)
-- [Audio converter](https://freecrow.com/en/audio-converter/)
-- [Video compressor](https://freecrow.com/en/video-compressor/)
-- [Audio cutter](https://freecrow.com/en/audio-cutter/)
+- [Transcriber](https://freecrow.com/transcriber/): video or audio to text with Whisper, in the browser
+- [Subtitles](https://freecrow.com/subtitles/): generate SRT and VTT subtitles
+- [Video to MP3](https://freecrow.com/video-to-mp3/)
+- [Audio converter](https://freecrow.com/audio-converter/)
+- [Video compressor](https://freecrow.com/video-compressor/)
+- [Audio cutter](https://freecrow.com/audio-cutter/)
 
 ## Stack
 
